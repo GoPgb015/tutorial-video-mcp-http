@@ -1,0 +1,38 @@
+{
+  "name": "tutorial-video-mcp-http",
+  "version": "1.0.0",
+  "description": "An OpenAI Apps SDK + MCP demo app that shows tutorial videos inline inside ChatGPT",
+  "main": "apps-sdk/http-mcp-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node apps-sdk/http-mcp-server.js",
+    "start:mcp-http": "node apps-sdk/http-mcp-server.js",
+    "build:widgets": "node build-widgets.js",
+    "dev": "node server/index.js",
+    "dev:api": "node server/api-server.js",
+    "dev:apps-sdk": "node apps-sdk/server.js",
+    "dev:widgets": "node apps-sdk/widget-server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "openai",
+    "apps-sdk",
+    "mcp",
+    "chatgpt",
+    "tutorial",
+    "inline-video",
+    "youtube"
+  ],
+  "author": "your-name",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tutorial-video-mcp-http
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build:widgets
+    startCommand: npm run start:mcp-http
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: BASE_URL
+        value: ${RENDER_EXTERNAL_URL}
