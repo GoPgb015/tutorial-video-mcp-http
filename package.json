@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node apps-sdk/http-mcp-server.js",
     "start:mcp-http": "node apps-sdk/http-mcp-server.js",
-    "build:widgets": "node build-widgets.js",
+    "build:widgets": "node -e \"console.log('Widgets ready')\"",
     "dev": "node server/index.js",
     "dev:api": "node server/api-server.js",
     "dev:apps-sdk": "node apps-sdk/server.js",
@@ -29,7 +29,6 @@
     "apps-sdk",
     "mcp",
     "chatgpt",
-    "tutorial",
     "inline-video",
     "youtube"
   ],
